@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>boll tech</title>
+    <link rel="stylesheet" href="styles/style.css">
+</head>
+
+<body>
+    <div class="bg-3d" aria-hidden="true">
+        <span class="orb orb-1"></span>
+        <span class="orb orb-2"></span>
+        <span class="orb orb-3"></span>
+    </div>
+    <!-- HEADER -->
+    <header>
+        <nav>
+            <div class="logo"></div>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#empresa">Empresa</a></li>
+                <li><a href="#portfolios">Portfólios</a></li>
+                <li><a href="#services">Serviços</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+    <!-- HOME -->
+    <section id="home" class="container">
+        <div class="container">
+            <div class="content">
+                <div class="badge">
+                    <span class="badge-dot"></span>
+                    Tecnologia que transforma negócios
+                </div>
+                <h1>Bem-vindo à <span>Bool Technology</span></h1>
+                <p>Lógica, criatividade e tecnologia trabalhando juntas para transformar ideias em soluções digitais
+                    reais, escaláveis e eficientes.</p>
+                <div class="hero-actions">
+                    <a href="#portfolios" class="btn-primary">Ver portfólios</a>
+                    <a href="#contato" class="btn-outline">Falar com a gente</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- empresa -->
+    <section id="empresa" class="container">
+        <h1>Sobre a Bool Technology</h1>
+        <div class="empresa-grid">
+
+            <div class="card info-card">
+                <div class="card-image">
+                    <img src="images/valores.png" alt="Imagem representando os valores da Bool Technology">
+                </div>
+                <div class="card-content">
+                    <h1>Nossos Valores</h1>
+                    <p>A Bool Technology nasceu da inquietação de jovens desenvolvedores que compartilhavam a mesma
+                        visão: a tecnologia pode e deve ser um agente de transformação real.</p>
+                </div>
+            </div>
+
+            <div class="card info-card">
+                <div class="card-image">
+                    <img src="images/missao.png" alt="Imagem representando a missão da Bool Technology">
+                </div>
+                <div class="card-content">
+                    <h1>Nossa Missão</h1>
+                    <p>Fornecer soluções digitais de excelência que ajudem nossos clientes a otimizar processos,
+                        aumentar eficiência e gerar valor sustentável.</p>
+                </div>
+            </div>
+
+            <div class="card info-card">
+                <div class="card-image">
+                    <img src="images/visao.png" alt="Imagem representando a visão da Bool Technology">
+                </div>
+                <div class="card-content">
+                    <h1>Nossa Visão</h1>
+                    <p>Ser referência em soluções digitais acessíveis, inovadoras e eficientes para empresas que desejam
+                        crescer com tecnologia.</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+    <section class="container" id="diferenciais">
+        <h1>Nossos Diferenciais</h1>
+        
+            <div class="diferencais-grid">
+                <div class="diferenciais-grid">
+                    <div class="diferencial-card">
+                        <h3 class="title-diferencial">Como funciona o orçamento do projeto?</h3>
+                         <p id="extra-valores" class="section-subtitle extra-content">O orçamento é elaborado com base nas necessidades específicas do cliente, levando em consideração a complexidade do projeto, as tecnologias envolvidas e o prazo de entrega. Após uma análise detalhada, apresentamos uma proposta clara e transparente, sem custos ocultos.</p>
+                            <button onclick="toggleExtra('extra-valores', this)">Leia mais</button>
+                           
+                    </div>
+                    <div class="diferencial-card">
+                        <h3 class="title-diferencial">O orçamento pode mudar durante o desenvolvimento?</h3>
+                        <p class="section-subtitle">Somente se houver mudança no escopo solicitado. Caso o cliente peça novas funcionalidades ou
+                            alterações fora do combinado inicial, o impacto é apresentado antes de qualquer execução.
+                        </p>
+                        <button onclick="toggleExtra('extra-valores', this)">Leia mais</button>
+                    </div>
+                    <div class="diferencial-card">
+                        <h3 class="title-diferencial">Vocês desenvolvem soluções sob medida?</h3>
+                        <p class="section-subtitle">Sim. Desenvolvemos sites, sistemas e aplicações personalizadas de acordo com a necessidade
+                            real
+                            de cada cliente, evitando soluções genéricas que não resolvem o problema.</p>
+                            <button onclick="toggleExtra('extra-valores', this)">Leia mais</button>
+                    </div>
+                    <div class="diferencial-card">
+                        <h3 class="title-diferencial">Qual é o prazo médio para entrega?</h3>
+                        <p class="section-subtitle">O prazo varia conforme a complexidade do projeto, mas geralmente entregamos soluções
+                            completas em
+                            4 a 8 semanas, com comunicação constante durante todo o processo.</p>
+                              <button onclick="toggleExtra('extra-valores', this)">Leia mais</button>
+                    </div>
+                    <div class="diferencial-card">
+                        <h3 class="title-diferencial">Vocês oferecem suporte após a entrega?</h3>
+                        <p class="section-subtitle">Sim. Oferecemos suporte contínuo aos clientes após a entrega do projeto, garantindo o sucesso
+                            a
+                            longo prazo.</p>
+                              <button onclick="toggleExtra('extra-valores', this)">Leia mais</button>
+                    </div>
+                </div>
+            </div>
+        
+    </section>
+    <!-- PORTFÓLIOS -->
+    <section id="portfolios">
+        <div class="container">
+            <h1>Portfólios</h1>
+            <p class="section-subtitle">Alguns projetos que mostram como transformamos código em resultado.</p>
+            <div class="portfolios-grid">
+                <div class="portfolios-card reveal">
+                    <h3>Fornalha - Doces e Salgados</h3>
+                    <p>Site criado para proporcionar uma experiência única, facilitando a visualização e o pedido de
+                        produtos artesanais de forma intuitiva e acessível.</p>
+                    <p>Totalmente responsivo, adaptando-se a qualquer dispositivo com navegação fluida e design
+                        otimizado para rapidez e usabilidade.</p>
+                    <h4>Tecnologias usadas</h4>
+                    <ul>
+                        <li><strong>Tailwind CSS</strong> – Layout moderno, responsivo e clean.</li>
+                        <li><strong>Alpine.js</strong> – Interatividade leve, incluindo controle de carrinho.</li>
+                        <li><strong>HTML5</strong> – Estrutura semântica e acessível.</li>
+                        <li><strong>JavaScript</strong> – Interações dinâmicas e controle de produtos.</li>
+                    </ul>
+                    <p class="quote">"Transformando ideias em soluções digitais para um futuro mais conectado e
+                        eficiente."</p>
+                    <p class="quote">"A experiência de navegar e comprar no site da Fornalha foi
+                        incrível!"<br><strong>Maria Oliveira, cliente satisfeita</strong></p>
+                    <div class="btn-link">
+                        <button onclick="window.open('https://github.com/GitParaAula/Nicolas-Upload', '_blank')">Ver
+                            repositório</button>
+                    </div>
+                </div>
+
+                <div class="portfolios-card reveal">
+                    <h3>Aplicativo To-Do List com CRUD </h3>
+                    <p>Sistema de gerenciamento de tarefas que permite adicionar, editar, excluir e marcar tarefas como
+                        concluídas.</p>
+                    <p>Back-end robusto com interface intuitiva, garantindo persistência dos dados e experiência fluida.
+                    </p>
+                    <h3>Tecnologias usadas</h4>
+                        <ul>
+                            <li><strong>PHP</strong> – Back-end para processamento e regras de negócio.</li>
+                            <li><strong>MySQL</strong> – Armazenamento e gestão das tarefas.</li>
+                            <li><strong>HTML5</strong> – Estrutura semântica da aplicação.</li>
+                            <li><strong>CSS</strong> – Estilização e layout responsivo.</li>
+                            <li><strong>jQuery</strong> – Interatividade dinâmica sem recarregar a página.</li>
+                        </ul>
+                        <p class="quote">"Transformando ideias em soluções digitais para um futuro mais organizado e
+                            produtivo."</p>
+                        <p class="quote">"A experiência de usar o sistema foi ótima!"<br><strong>João Costa, usuário
+                                satisfeito</strong></p>
+                        <div class="btn-link">
+                            <button
+                                onclick="window.open('https://github.com/PaREMonDcOno/portfolio1.git', '_blank')">Ver
+                                repositório</button>
+                        </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="container" id="services">
+        <h1>Nossos Serviços</h1>
+        <div class="card">
+            <h1>Serviços</h1>
+            <p class="section-subtitle">Do conceito ao deploy: entregamos soluções completas, com foco em eficiência e
+                resultado.</p>
+            <div class="services-container">
+                <div class="ser-card reveal">
+                    <h2>Desenvolvimento de Sites e Sistemas Web</h2>
+                    <p>Criação de sites institucionais, landing pages e sistemas web sob medida, focados em performance,
+                        responsividade e experiência do usuário.</p>
+                </div>
+                <div class="ser-card reveal">
+                    <h2>Aplicações Personalizadas & Integrações</h2>
+                    <p>Desenvolvimento de aplicações customizadas, automações e integrações entre sistemas para otimizar
+                        processos e reduzir trabalho manual.</p>
+                </div>
+                <div class="ser-card reveal">
+                    <h2>Consultoria em Transformação Digital</h2>
+                    <p>Análise de processos, diagnóstico tecnológico e definição de soluções digitais que geram
+                        resultado real para o negócio.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="contato">
+        <div class="container reveal">
+            <h1>Contato</h1>
+            <p class="section-subtitle">Tem um projeto em mente? Fale com a Bool Technology.</p>
+            <div class="contato-layout">
+                <div>
+                    <p class="contato-intro">Preencha o formulário com o máximo de detalhes possível sobre seu projeto
+                        ou necessidade.</p>
+                    <form action="formulario.php" method="post">
+                        <div class="form-group">
+                            <label for="nome">Nome</label>
+                            <input type="text" id="nome" name="nome" placeholder="Seu nome completo" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">E-mail</label>
+                            <input type="email" id="email" name="email" placeholder="seuemail@exemplo.com" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="assunto">Assunto</label>
+                            <input type="text" id="assunto" name="assunto" placeholder="Sobre o que quer falar?"
+                                required>
+                        </div>
+                        <div class="form-group">
+                            <label for="mensagem">Mensagem</label>
+                            <textarea id="mensagem" name="mensagem" rows="5"
+                                placeholder="Descreva seu projeto com o máximo de detalhes possível."
+                                required></textarea>
+                        </div>
+                        <button type="submit">Enviar mensagem</button>
+                    </form>
+                </div>
+                <div class="contato-info">
+                    <h3>Outros canais</h3>
+                    <p><strong>E-mail:</strong> contato@booltechnology.com</p>
+                    <p><strong>Telefone/WhatsApp:</strong> (11) 99999-9999</p>
+                    <p><strong>Cidade:</strong> São Paulo - SP</p>
+                    <p><strong>Disponibilidade:</strong> Horário comercial, com possibilidade de reuniões remotas
+                        agendadas.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <footer>
+        <p>&copy;<span id="year"></span>Bool Technology. Todos os direitos reservados.</p>
+    </footer>
+    <script src="javascript/main.js"></script>
+
+</body>
+
+</html>
